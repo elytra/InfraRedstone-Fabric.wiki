@@ -6,9 +6,9 @@
 
 == Player Information ==
 
-[[Infra Redstone Cable]]
+[[Infra-Redstone Cable]]
 
-[[Infra Redstone Scaffolding]]
+[[Infra-Redstone Scaffolding]]
 
 [[Diode]]
 
