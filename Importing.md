@@ -1,12 +1,10 @@
-## note: InfraRedstone for Fabric is having a couple issues with the Elytra maven, so it'll be available soon. For now, use [jitpack](https://www.jitpack.io/#elytra/infraredstone-fabric/SNAPSHOT).
-
 InfraRedstone is hosted on the Elytra maven. To add InfraRedstone to a project, add this to your repositories in build.gradle: 
 ```gradle
 maven {
     url 'https://repo.elytradev.com/'
 }
 ```
-Then, in your build.gradle dependencies, add:
+Then, in your build.gradle dependencies, add this, adjusted to the proper version:
 ```gradle
 modCompile 'com.elytradev.infraredstone-fabric:18w50a-1.0.29'
 ```
