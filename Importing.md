@@ -6,7 +6,7 @@ maven {
 ```
 Then, in your build.gradle dependencies, add this, adjusted to the proper version:
 ```gradle
-modCompile 'com.elytradev.infraredstone-fabric:18w50a-1.0.29'
+modCompile 'com.elytradev.infraredstone-fabric:master-19w02a-1.0.1.34'
 ```
 Lastly, run `gradlew <your IDE's setup task>` from your command line, and InfraRedstone should be ready to develop with!
 
